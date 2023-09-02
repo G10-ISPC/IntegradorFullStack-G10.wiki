@@ -1,1 +1,1 @@
-Se presentó bosquejo del home. Se revisaron imagenes, se eligió logotipo. Se presentó DER y se agregaron nuevas entidades. Se crearon ramas de cada desarrollador en github. Se revisó modificación de documentación y se corrigieron historias de usuarios
+02/09/23: Se presentó bosquejo del home. Se revisaron imagenes, se eligió logotipo. Se presentó DER y se agregaron nuevas entidades. Se crearon ramas de cada desarrollador en github. Se revisó modificación de documentación y se corrigieron historias de usuarios
