@@ -1,0 +1,1 @@
+Se subió al Github el home.. surgieron conflictos debido a que habían otros colaboradores que también habian realizado cambios en el mismo html pero se lograron resolver y unificar código.
