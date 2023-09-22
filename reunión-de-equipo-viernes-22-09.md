@@ -1,0 +1,3 @@
+22/09/2023:
+Se trabajó con python, se realizaron modulos pedidos. No logramos chequear si hay conexion con la base de datos.
+Con respecto al equipo de trabajo: Marysol Grade avisó que abandona la cursada por lo que elegimos nuevo ProductOwer: Carla Arévalo. Quedamos activos: Delfina Aricoma, Laura Cruz, Antonio Figueroa, Micaela Juarez, Carla Arévalo, Mariana Cos. El resto: Abba, Francisco Tomas, Tomás Ardiles Colacci no avisaron si continúan en el equipo o no. 
